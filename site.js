@@ -38,6 +38,12 @@ app.config(['$routeProvider', '$locationProvider',
       $locationProvider.html5Mode(true);
   }]);
 
+app.run(function ($rootScope, $location) {
+    $rootScope.$on('$routeChangeSuccess', function(){
+        ga('send', 'pageview', $location.path());
+    });
+});
+
 
 
 

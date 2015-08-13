@@ -1,0 +1,134 @@
+<html ng-app="S2Wedding">
+<head>
+	<title>S^2 Wedding</title>
+
+	<link href='http://fonts.googleapis.com/css?family=Raleway|Parisienne' rel='stylesheet' type='text/css'>
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+
+	<base href="/">
+
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+		}
+		html, body {
+			height:100%;
+			font-family: 'Raleway', sans-serif;
+
+		}
+
+    #page {
+    	display:-webkit-flex;
+    	-webkit-align-items:center;
+    	-webkit-justify-content:center;
+    	display: flex;
+    	align-items:center;
+    	justify-content:center;
+    	height:100%;
+    }
+    #theboosimage {
+    	width:300px;
+    	padding:16px;
+    }
+    #main {
+    	width:700px;
+    }
+
+    a {
+    	text-decoration:none;
+    	color:black;
+    }
+    h1 {
+    	text-align:center;
+    }
+    p {
+    	margin-bottom:16px;
+    }
+    navigation a {
+    	float:left;
+    	width: calc( 100%/2 - 18px );
+    	font-size:1.3em;
+    	height:150px;
+    	border:1px solid #CDCDCD;
+    	display:-webkit-flex;
+    	-webkit-align-items:center;
+    	-webkit-justify-content:center;
+    	display:flex;
+    	align-items:center;
+    	justify-content:center;
+    	margin:0 16px 16px 0;
+    	padding:16px;
+    	box-sizing:border-box;
+    	border-radius:4px;
+    	/*text-transform: uppercase;*/
+    }
+    p a {
+    	color:blue;
+    }
+    img {
+    	max-width:100%;
+    }
+    .fancy {
+    	font-family: 'Parisienne', cursive;
+    }
+    label {
+    	display:block;
+    	margin-bottom:16px;
+    }
+    label span {
+    	display:block;
+    }
+    button {
+    	padding:8px 16px;
+    }
+
+    .flip {
+    	-moz-transform: scaleX(-1);
+    	-o-transform: scaleX(-1);
+    	-webkit-transform: scaleX(-1);
+    	transform: scaleX(-1);
+    	filter: FlipH;
+    	-ms-filter: "FlipH";
+    }
+
+    @media (max-width: 600px) {
+    	#main {
+    		width:auto;
+    		text-align:left;
+    		padding:16px;
+    	}
+    	#page {
+    		display:block;
+    		text-align:center;
+    		width:auto;
+    	}
+    	#theboosimage {
+    		width:auto;
+    	}
+    	navigation a {
+    		float:none;
+    		width: calc( 100% - 32px);
+    		margin:16px;
+    		height:75px;
+    		text-align:center;
+    	}
+
+
+    }
+</style>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.3/angular.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.3/angular-route.min.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+	<div id="page">
+		<div id="theboosimage" ng-controller="BooCtrl">
+			<h1 class="fancy"><a href="/">{{names}}</a></h1>
+			<img src="theboos.jpg"  ng-class="shouldFlip"/>
+		</div>
+		<div id="main" ng-view>
+		</div>
+	</div>
+</body>
+</html>

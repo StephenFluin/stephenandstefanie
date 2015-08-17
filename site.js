@@ -46,7 +46,7 @@ app.run(function ($rootScope, $location) {
     });
 });
 
-
+// Use this for the home / header navigation with the picture of the two of us
 app.controller("BooCtrl", function($scope) {
   if(window.location.hostname == "stephenandstefanie.com") {
     $scope.names = "Stephen & Stefanie";

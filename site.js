@@ -1,5 +1,6 @@
 var app = angular.module("S2Wedding", ["ngRoute"]);
 
+// Routes and URLs for the site
 app.config(['$routeProvider', '$locationProvider',
   function($routeProvider, $locationProvider) {
     $routeProvider.
@@ -38,6 +39,7 @@ app.config(['$routeProvider', '$locationProvider',
       $locationProvider.html5Mode(true);
   }]);
 
+// Track all pageviews with Google Analytics
 app.run(function ($rootScope, $location) {
     $rootScope.$on('$routeChangeSuccess', function(){
         ga('send', 'pageview', $location.path());

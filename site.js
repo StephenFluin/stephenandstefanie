@@ -45,8 +45,6 @@ app.run(function ($rootScope, $location) {
 });
 
 
-
-
 app.controller("BooCtrl", function($scope) {
   if(window.location.hostname == "stephenandstefanie.com") {
     $scope.names = "Stephen & Stefanie";
@@ -59,6 +57,8 @@ app.controller("BooCtrl", function($scope) {
 
 app.controller("HomeCtrl", function($scope) {
 });
+
+// Global URLs for data
 var host = 'https://stephen-and-stefanie.firebaseio.com';
 var songHost = host + '/songs.json';
 var rsvpHost = host + '/rsvps.json';

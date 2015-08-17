@@ -1,7 +1,12 @@
 RewriteEngine on
+RewriteRule /?.git/ - [R=404,L]
+RewriteRule /?.gitignore - [R=404,L]
+
 RewriteCond %{REQUEST_FILENAME} -s [OR]
 RewriteCond %{REQUEST_FILENAME} -l [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^.*$ - [NC,L]
 
 RewriteRule ^(.*) /index.html [NC,L]
+
+

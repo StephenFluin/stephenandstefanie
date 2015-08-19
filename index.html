@@ -31,9 +31,6 @@
     	width:300px;
     	padding:16px;
     }
-    #main {
-    	width:700px;
-    }
 
     a {
     	text-decoration:none;
@@ -92,7 +89,23 @@
     	-ms-filter: "FlipH";
     }
 
+    @media (min-width: 600px) {
+    	#main {
+	    	max-height:100%;
+	    	overflow-y:auto;
+	    	width:700px;
+	    }
+    }
+
     @media (max-width: 600px) {
+    	h1 {
+		    position: fixed;
+		    background-color: white;
+		    z-index: 1000;
+		    width: 100%;
+		    padding-top: 16px;
+		    top: 0px;
+    	}
     	#main {
     		width:auto;
     		text-align:left;

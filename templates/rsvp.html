@@ -25,6 +25,13 @@
 		<span>Got any special messages for us?</span>
 		<input type="text" ng-model="rsvp.message"/>
 	</label>
+  <label>
+		<span>Activities Interest</span> 
+		<input type="checkbox" name="activity" ngmodel="rsvp.activities" value="Ziplining">Ziplining<br>
+    	<input type="checkbox" name="activity" ngmodel="rsvp.activities" value="Fishing">Fishing<br>
+    	<input type="checkbox" name="activity" ngmodel="rsvp.activities" value="Rainforest Hiking">Rainforest Hiking<br>
+    	<input type="checkbox" name="activity" ngmodel="rsvp.activities" value="Arenal Volcano Tour">Arenal Volcano Tour<br>
+	</label>
 	<button ng-click="submit();">Submit</button>
 </form>
 <div ng-hide="!done">

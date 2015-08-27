@@ -1,39 +1,55 @@
 
 <form ng-hide="done">
-	<h2>Please RSVP for our ceremony in Costa Rica</h2>
-	<label>
-		<span>What is your name?</span> 
+	<h2>Please RSVP for Our Ceremony in Costa Rica<br>
+     by September 15th</h2><br>
+  	<label>
+		<h3>Guest name(s)?</h3> 
 		<input ng-model="rsvp.name"/>
 	</label>
-	<label>
-		<span>What is your email address?</span> 
-		<input ng-model="rsvp.email"/>
+  	<h3>Response:</h3> 
+  	<label style="display:inline">
+		<input type="radio" ng-model="rsvp.response" value="yes"/>Will be there!
 	</label>
-	<label>
-	<span>How many additional guests will you be bringing?</span> 
-		<input type="number" ng-model="rsvp.guests"/>
-	</label>
-	<label>
-		<span>When will you arrive?</span> 
-		<input type="date" ng-model="rsvp.arrival" value="2016-03-11"/>
-	</label>
-	<label>
-		<span>Departure Date</span> 
-		<input type="date" ng-model="rsvp.departure" value="2016-03-13"/>
-	</label>
-	<label>
-		<span>Got any special messages for us?</span>
-		<input type="text" ng-model="rsvp.message"/>
-	</label>
-  <label>
-		<span>Activities Interest</span> 
-		<input type="checkbox" ng-model="rsvp.activities.ziplining" value="Ziplining">Ziplining<br>
-    	<input type="checkbox" ng-model="rsvp.activities.fishing" value="Fishing">Fishing<br>
-    	<input type="checkbox" ng-model="rsvp.activities.hiking" value="Rainforest Hiking">Rainforest Hiking<br>
-    	<input type="checkbox" ng-model="rsvp.activities.volcano" value="Arenal Volcano Tour">Arenal Volcano Tour<br>
-	</label>
-	<button ng-click="submit();">Submit</button>
+    <label style="display:inline">
+		<input type="radio" ng-model="rsvp.response" value="no"/>Will raise a glass to you from a distance!
+	</label><br><br>
+  <div ng-show="rsvp.response=='yes'">
+     <label>
+        <h3>What is your email address?</h3> 
+        <input ng-model="rsvp.email"/>
+     </label>
+    <label>
+        <h3>What is your country of departure?</h3> 
+        <input type="text" ng-model="rsvp.country"/>
+     </label>
+     <label>
+        <h3>Arrival Date:</h3> 
+        <input type="date" ng-model="rsvp.arrival" value="2016-03-11"/>
+     </label>
+     <label>
+        <h3>Departure Date:</h3> 
+        <input type="date" ng-model="rsvp.departure" value="2016-03-13"/>
+     </label>
+    <label>
+        <h3>Flight Information:</h3> 
+        <input type="text" ng-model="rsvp.flight"/>
+     </label>
+     <label>
+        <h3>Have any special messages for us?</h3>
+        <input type="text" ng-model="rsvp.message"/>
+     </label>
+    <label>
+        <h3>We are interested in the following activites:</h3> 
+        <input type="checkbox" ng-model="rsvp.activities.ziplining" value="Ziplining">Ziplining<br>
+        <input type="checkbox" ng-model="rsvp.activities.fishing" value="Fishing">Fishing<br>
+        <input type="checkbox" ng-model="rsvp.activities.hiking" value="Rainforest Hiking">Rainforest Hiking<br>
+        <input type="checkbox" ng-model="rsvp.activities.volcano" value="Arenal Volcano Tour">Arenal Volcano Tour<br>
+        <input type="checkbox" ng-model="rsvp.activities.horse" value="Horseback Riding">Horseback Riding<br>
+     </label>
+  	</div>
+	<button ng-click="submit();">Click to RSVP</button>
 </form>
 <div ng-hide="!done">
-	<p>Thanks so much! We can't wait to see you at our wedding!</p>
+	<p ng-show="rsvp.response=='yes'">Thanks so much! We can't wait to see you at our wedding!</p>
+  	<p ng-hide="rsvp.response=='yes'">Thank you for the RSVP. We hope to see you soon!</p>
 </div>

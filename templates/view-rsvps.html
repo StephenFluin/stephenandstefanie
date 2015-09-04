@@ -2,14 +2,20 @@
 #main {
 	width:100%;
 }
+table {
+	border-collapse: collapse;
+	margin:2px;
+}
+td {
+	border:1px solid #DDD;
+}
 </style>
 <h2>Current RSVPs</h2>
 <table>
 <tr>
 <th>Name</th>
-<td>Response</td>
+<th>Response</th>
 <th>Email</th>
-<th>Guests</th>
 <th>Arrival Date</th>
 <th>Departure Date</th>
 <th>Message</th>
@@ -18,9 +24,11 @@
 <td>{{rsvp.name}}</td>
 <td>{{rsvp.response}}</td>
 <td>{{rsvp.email}}</td>
-<td>{{rsvp.guests}}</td>
 <td>{{rsvp.arrival | date}}</td>
 <td>{{rsvp.departure | date}}</td>
-<td>{{rsvp.message}}</td>
+<td>
+	<div ng-show="rsvp.flight">{{rsvp.flight}}</div>
+	<div ng-show="rsvp.message">{{rsvp.message}}</div>
+</td>
 </tr>
 </table>

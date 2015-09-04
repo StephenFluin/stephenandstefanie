@@ -67,7 +67,6 @@ var rsvpHost = host + '/rsvps.json';
 
 app.controller("RSVPCtrl", function($scope, $http) {
   $scope.rsvp = {};
-  $scope.rsvp.guests = 0;
   $scope.rsvp.arrival = new Date("2016-03-11 CST");
   $scope.rsvp.departure = new Date("2016-03-13 CST");
   $scope.rsvp.timestamp = Date.now();

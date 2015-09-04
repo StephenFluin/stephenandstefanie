@@ -1,7 +1,13 @@
+<style>
+#main {
+	width:100%;
+}
+</style>
 <h2>Current RSVPs</h2>
 <table>
 <tr>
 <th>Name</th>
+<td>Response</td>
 <th>Email</th>
 <th>Guests</th>
 <th>Arrival Date</th>
@@ -10,10 +16,11 @@
 </tr>
 <tr ng-repeat="rsvp in rsvps">
 <td>{{rsvp.name}}</td>
+<td>{{rsvp.response}}</td>
 <td>{{rsvp.email}}</td>
 <td>{{rsvp.guests}}</td>
-<td>{{rsvp.arrival}}</td>
-<td>{{rsvp.departure}}</td>
+<td>{{rsvp.arrival | date}}</td>
+<td>{{rsvp.departure | date}}</td>
 <td>{{rsvp.message}}</td>
 </tr>
 </table>

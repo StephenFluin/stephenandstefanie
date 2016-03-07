@@ -1,0 +1,29 @@
+{
+  "name": "stephen-and-stefanie",
+  "version": "0.1.0",
+  "description": "The Stephen and Stefanie Website",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "gulp": "^3.9.0",
+    "gulp-angular-templates": "0.0.2",
+    "gulp-concat": "^2.6.0",
+    "gulp-jshint": "^2.0.0",
+    "gulp-rename": "^1.2.2",
+    "gulp-rsync": "0.0.5",
+    "gulp-sass": "^2.1.1",
+    "gulp-uglify": "^1.5.1",
+    "gulp-webserver": "^0.9.1",
+    "jshint": "^2.9.1",
+    "watch": "^0.17.1"
+  },
+  "dependencies": {
+    "angular-ui-router": "^0.2.18",
+    "gulp-concat": "^2.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://julia/super/documents/repo/stephenandstefanie.com.git"
+  },
+  "author": "Stephen Fluin"
+}

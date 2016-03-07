@@ -1,0 +1,189 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing:border-box;
+}
+html, body {
+	height:100%;
+	font-family: 'Poppins:300', sans-serif;
+
+}
+body {
+
+	background-color: #D4D7DB;
+	background: url('/images/flower.svg');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+#page {
+	margin:0px auto;
+	width:1000px;
+	text-align:center;
+}
+#theboosimage {
+	padding:16px;
+	text-align:center;
+}
+#theboosimage img {
+	width:300px;
+}
+navigation {
+
+	background-color:#8A9198;
+	width:100%;
+	display:block;
+	padding:16px;
+	border-bottom:4px solid #8A9CAF;
+}
+navigation a {
+	font-weight:bold;
+	font-size:1.1em;
+	margin:0 16px;
+	color:white;
+	padding:16px;
+
+}
+navigation a.active {
+	background-color:#8A9CAF;
+}
+.subnav {
+	background-color:#A9B6C4;
+	list-style:none;
+	width:100%;
+	text-align:center;
+	margin:0 auto;
+	padding:16px;
+}
+.subnav li {
+	font-weight:bold;
+	font-size:1.1em;
+	margin:0 16px;
+	
+	display:inline;
+
+}
+.subnav a {
+	color:white;
+}
+#main {
+	background-color:white;
+}
+.content {
+	min-height:400px;
+	padding:16px;
+}
+a {
+	text-decoration:none;
+	color:black;
+}
+h1 {
+	text-align:center;
+}
+h2 {
+	margin-bottom:16px;
+}
+h3 {
+	font-size: 18px;
+	font-weight: bold;
+	margin:16px;
+}
+p {
+	margin-bottom:16px;
+}
+
+p a {
+	color:blue;
+}
+img {
+	max-width:100%;
+}
+.fancy {
+	font-family: 'Parisienne', cursive;
+}
+label {
+	display:block;
+	margin-bottom:16px;
+}
+label span {
+	display:block;
+}
+button {
+	padding:8px 16px;
+}
+
+table {
+	border-collapse:collapse;
+	width:100%;
+}
+table tr:nth-child(even) {
+	background-color:#DCDCDC;
+}
+table td {
+	border: 1px solid grey;
+	padding:16px;
+}
+#footer {
+	background-color:white;
+	padding:16px;
+}
+
+.flip {
+	-moz-transform: scaleX(-1);
+	-o-transform: scaleX(-1);
+	-webkit-transform: scaleX(-1);
+	transform: scaleX(-1);
+	filter: FlipH;
+	-ms-filter: "FlipH";
+}
+
+@media (min-width: 600px) {
+
+}
+
+@media (max-width: 600px) {
+
+	#main {
+		width:auto;
+		text-align:left;
+		padding:16px;
+	}
+	#page {
+		display:block;
+		text-align:center;
+		width:auto;
+	}
+	#theboosimage {
+		width:auto;
+	}
+	navigation {
+		padding:0;
+		border-bottom:0;
+	}
+	navigation a {
+		float:none;
+		display:block;
+		width: calc( 100% + 32px);
+		margin:0px -16px;
+		height:45px;
+		text-align:center;
+		background-color: #E57871;
+		border:0;
+		border-bottom: 1px solid white;
+		border-radius:0;
+		color:white;
+	}
+	.subnav {
+		padding:0px;
+		margin:0px;
+	}
+	.subnav li {
+		display:block;
+		padding:16px;
+		margin:0;
+		border:1px solid white;
+	}
+
+
+}

@@ -124,6 +124,17 @@ table td {
 	border: 1px solid grey;
 	padding:16px;
 }
+#guestList div {
+	float:left;
+	width:180px;
+	margin:8px;
+}
+#guestList div img {	
+	border-radius:32px;
+}
+#guestList span {
+	font-weight:bold;
+}
 #footer {
 	background-color:white;
 	padding:16px;
